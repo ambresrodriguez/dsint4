@@ -25,10 +25,10 @@ on:
 
     - name: Build with PyInstaller
       run: |
-        pyinstaller -onefile -windowed -name "HolaMundo"
-  hola_mundo.py
+        pyinstaller -onefile -windowed -name "calculadora" calculadora.py
+
     - name: Upload Artifact
-    uses: actions/upload-artifact@v4
-    with:
-    name: HolaMundo-exe
-    path: dist/HolaMundo.exe
+      uses: actions/upload-artifact@v4
+      with:
+      name: HolaMundo-exe
+      path: dist/HolaMundo.exe
